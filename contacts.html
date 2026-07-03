@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Портфолио</title>
+    <link rel="stylesheet" href="./styles/main.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <header>
+        <nav class="menu">
+            <ul class="menu__marked">
+                <li class="menu__mark">
+                    <p class="menu__marker menu__marker_lighter">●</p>
+                </li>
+                <li class="menu-mark">
+                    <p class="menu__marker">Свободна для проектов</p>
+                </li>
+            </ul>
+            <ul class="menu__list">
+                <li class="menu__item">
+                    <a class="menu__link" href="./index.html#hero-block">Обо мне</a>
+                </li>
+                <li class="menu__item">
+                    <a class="menu__link" href="./index.html#competencies">Компетенции</a>
+                </li>
+                <li class="menu__item">
+                    <a class="menu__link" href="./index.html#advantages">Преимущества</a>
+                </li>
+            </ul>
+            <button class="menu__do-order" onclick="location.href='#contact'">Оставить заявку</button>
+        </nav>
+    </header>
+    <main>
+        <hero>
+            <div id="hero-block" class="wrapper-hero wrapper-hero-contacts">
+                <div class="about about-contact">
+                    <div class="about__all-about">
+                        <ul class="about__capabilities">
+                            <li class="about__worktime-wrapper">
+                                <img src="./imaj_es/clock.svg" alt="" class="about__icon">
+                                <p class="about__worktime">Работаю с 10:00 до 20:00</p>
+                            </li>
+                            <li class="about__worktime-wrapper about_capability-wrapper">
+                                <img src="./imaj_es/case.svg" alt="" class="about__icon">
+                                <p class="about__worktime about__capability">B2B & B2C Сотрудничество</p>
+                            </li>
+                        </ul>
+                        <div class="about__text">
+                            <h1 class="about__header contact-header">Контакты</h1>
+                            <h2 class="about__accom">Готовы обсудить ваш проект?</h2>
+                            <p class="about__about-text">
+                                Оставьте свои контакты и я свяжусь с вами.</p>
+                            <div class="about__thanks-wrapper">
+                                <p class="about__about-text about__thanks">
+                                    Благодарю за выбор сотрудничества со мной</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </hero>
+        <section id="contact" class="contact">
+            <div class="contacts">
+                <div class="wrapper-wrapper">
+                    <div class="contact-container fixed-container">
+                        <div class="contact-wrapper contact-wrapper1">
+                            <img src="./imaj_es/ep_location.svg" class="card__icon">
+                            <div class="contacts-align">
+                                <h2 class="contacts-title">г. Санкт-Петербург</h2>
+                                <p class="">ул. Речная-Прибрежная, д.72</p>
+                                <p class="contacts-text availability">● Доступна для личных встреч в СПБ</p>
+                            </div>
+                        </div>
+                        <div class="contact-wrapper">
+                            <img src="./imaj_es/ic_outline-email.svg" class="card__icon">
+                            <div class="contacts-align">
+                                <p class="social">Email</p>
+                                <p class="contacts-text">amytnikova@yandex.ru</p>
+                            </div>
+                        </div>
+                        <div class="contact-wrapper">
+                            <img src="./imaj_es/gravity-ui_logo-telegram.svg" class="card__icon">
+                            <div class="contacts-align">
+                                <p class="social">telegram</p>
+                                <p class="contacts-text">@cosbeller</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="contact-container input-container">
+                        <div class="input-wrapper">
+                            <div class="input-fields">
+                                <div class="input-feild-wrapper">
+                                    <p class="feild-description">Ваше имя</p>
+                                    <input class="my-input" type="text" placeholder="">
+                                </div>
+                                <div class="input-feild-wrapper">
+                                    <p class="feild-description">Телефон / Telegram</p>
+                                    <input class="my-input" type="text" placeholder="">
+                                </div>
+                            </div>
+                            <div class="input-feild-wrapper">
+                                <p class="feild-description">Расскажите в двух словах о задаче</p>
+                                <input class="my-input" type="text" placeholder="">
+                            </div>
+                            <button id="request" class="about__order">Оставить заявку</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <div class="modal" id="my-modal">
+            <div class="modal__box">
+                <img src="./imaj_es/checkmark.svg" alt="Галочка" class="check-icon">
+                <h2 class="contacts-title">Заявка отправлена</h2>
+                <button class="about__order" id="close-modal">Закрыть</button>
+            </div>
+        </div>
+        <script defer src="./jsfile/buttons.js"></script>
+    </main>
+    <footer>
+        <div class="footer-text">
+            <div class="str1">
+                <a href="" class="additional">Политика конфиденциальности</a>
+                <span>•</span>
+                <a href="" class="additional">Дополнительная информация</a>
+            </div>
+            <div class="str1">2026</div>
+        </div>
+    </footer>
+</body>

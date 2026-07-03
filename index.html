@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Портфолио</title>
+    <link rel="stylesheet" href="./styles/main.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <header>
+        <nav class="menu">
+            <ul class="menu__marked">
+                <li class="menu__mark">
+                    <p class="menu__marker menu__marker_lighter">●</p>
+                </li>
+                <li class="menu-mark">
+                    <p class="menu__marker">Свободна для проектов</p>
+                </li>
+            </ul>
+            <ul class="menu__list">
+                <li class="menu__item">
+                    <a class="menu__link" href="#hero-block">Обо мне</a>
+                </li>
+                <li class="menu__item">
+                    <a class="menu__link" href="#competencies">Компетенции</a>
+                </li>
+                <li class="menu__item">
+                    <a class="menu__link" href="#advantages">Преимущества</a>
+                </li>
+            </ul>
+            <button class="menu__do-order" onclick="location.href='./contacts.html#contact'">Оставить заявку</button>
+        </nav>
+    </header>
+    <hero>
+        <div id="hero-block" class="wrapper-hero">
+            <div class="about">
+                <div class="about__all-about">
+                    <ul class="about__capabilities">
+                        <li class="about__worktime-wrapper">
+                            <img src="./imaj_es/clock.svg" alt="" class="about__icon">
+                            <p class="about__worktime">Работаю с 10:00 до 20:00</p>
+                        </li>
+                        <li class="about__worktime-wrapper about_capability-wrapper">
+                            <img src="./imaj_es/case.svg" alt="" class="about__icon">
+                            <p class="about__worktime about__capability">B2B & B2C Сотрудничество</p>
+                        </li>
+                    </ul>
+                    <div class="about__text">
+                        <h1 class="about__header">Обо мне</h1>
+                        <h2 class="about__accom">Сопровождаю проект от идеи до внедрения</h2>
+                        <p class="about__about-text">
+                            Меня зовут Мытникова Ангелина. Я студентка в направлении:
+                            Прикладная информатика в экономике. Объединяю строгий экономический анализ и современные
+                            IT-решания для роста вашего бизнеса</p>
+                    </div>
+                </div>
+                <div class="about__continue-buttons">
+                    <button class="about__order" onclick="location.href='./contacts.html#contact'">Оставить заявку
+                        <img src="./imaj_es/glyphs_arrow-bold.svg" alt="" class="about-icon">
+                    </button>
+                    <button class="about__order about__know-more" onclick="location.href='#competencies'">Узнать больше
+                    </button>
+                </div>
+            </div>
+            <div class="photo-wrapper">
+                <div class="photo-container">
+                    <img src="./imaj_es/photo.png" alt="photo" class="photo">
+                </div>
+                <ul class="introdusing">
+                    <li class="intro">Ангелина Мытникова</li>
+                    <li class="prof">IT-аналитик & разработчик баз данных</li>
+                </ul>
+            </div>
+        </div>
+    </hero>
+    <section id="competencies" class="block">
+        <div class="title">
+            <div class="title__container">
+                <p class="title__pre-header">Что я умею</p>
+                <h2 class="title__header">Профессиональные компетенции</h2>
+                <p class="title__description">Слияние системной аналитики, управления базами данных и глубокого
+                    понимания бизнес-процессов</p>
+            </div>
+        </div>
+        <div id="advantages" class="cardwrap">
+            <div class="card">
+                <div class="card__cardholder">
+                    <img src="./imaj_es/skills-graph.svg" alt="" class="card__icon">
+                    <div class="card__plate">
+                        <h2 class="card__title">Анализ данных и учет</h2>
+                        <p class="card__text">Владею продвинутыми инструментами структурирования данных и финансового
+                            учета. Помогаю находить точки эффективности в текущих процессах.</p>
+                        <hr class="card__divider">
+                        <a href="/" class="card__link">Подробнее о методах →</a>
+                    </div>
+                </div>
+                <div class="card__cardholder">
+                    <img src="./imaj_es/skills-coin.svg" alt="" class="card__icon">
+                    <div class="card__plate">
+                        <h2 class="card__title">Экономика процессов</h2>
+                        <p class="card__text">Разбираюсь в учете товарно-материальных ценностей (ТМЦ), точном рассчете
+                            себестоимости и организации прозрачного документооборота.</p>
+                        <hr class="card__divider">
+                        <a href="/" class="card__link">Подробнее о методах →</a>
+                    </div>
+                </div>
+                <div class="card__cardholder">
+                    <img src="./imaj_es/skills-base.svg" alt="" class="card__icon">
+                    <div class="card__plate">
+                        <h2 class="card__title">Базы данных & Отчеты</h2>
+                        <p class="card__text">Проектирую надежные, нормализованные реляционные базы данных. Создаю
+                            наглядные, интерактивные дашборды для быстрого принятия решений</p>
+                        <hr class="card__divider">
+                        <a href="/" class="card__link">Подробнее о методах →</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="block block2">
+        <div class="title">
+            <div class="title__container">
+                <p class="title__pre-header pre-header2">Ценность</p>
+                <h2 class="title__header">Что вы получаете, работая со мной</h2>
+                <p class="title__description">Вместо хаотичных таблиц и рутинной работы вы получаете настроенную систему
+                </p>
+            </div>
+        </div>
+        <div class="cardwrap">
+            <div class="card card2">
+                <div class="card__cardholder cardholder2">
+                    <div class="card__cardhold">
+                        <p class="card__icon card__number">01</p>
+                        <div class="card__plate card__align">
+                            <h2 class="card__title card__title-align">Комфорт</h2>
+                            <p class="card__text card__text2">Тщательно анализирую ваши бизнес-процессы, движение
+                                документов и текущие «точки боли». Я не просто проектирую структуру «из учебника» — я
+                                создаю рабочую среду, в которой вам и вашим сотрудникам приятно находиться.</p>
+                            <div class="card__bulletwrapper">
+                                <div class="card__bullet">
+                                    <img src="./imaj_es/check.svg" alt="" class="card__check">
+                                    <p class="card__link card__bullettext">Понятные, интуитивные справочники</p>
+                                </div>
+                                <div class="card__bullet">
+                                    <img src="./imaj_es/check.svg" alt="" class="card__check">
+                                    <p class="card__link card__bullettext">Логичные, неперегруженные отчеты</p>
+                                </div>
+                                <div class="card__bullet">
+                                    <img src="./imaj_es/check.svg" alt="" class="card__check">
+                                    <p class="card__link card__bullettext">Минимум лишних кликов и рутины</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="card__cardholder cardholder2">
+                    <div class="card__cardhold">
+                        <p class="card__icon card__number card__number-gren">02</p>
+                        <div class="card__plate card__align">
+                            <h2 class="card__title card__title-align">Качество</h2>
+                            <p class="card__text card__text2">Гарантирую чистоту обработки ваших данных. Внедряю строгую
+                                валидацию на этапе ввода, чтобы полностью исключить возможность человеческого фактора
+                                или арифметических сбоев.</p>
+                            <div class="card__bulletwrapper">
+                                <div class="card__bullet">
+                                    <img src="./imaj_es/check1.svg" alt="" class="card__check">
+                                    <p class="card__link card__bullettext">Исключение дублирования карточек и записей
+                                    </p>
+                                </div>
+                                <div class="card__bullet">
+                                    <img src="./imaj_es/check1.svg" alt="" class="card__check">
+                                    <p class="card__link card__bullettext">Интеллектуальный контроль ввода</p>
+                                </div>
+                                <div class="card__bullet">
+                                    <img src="./imaj_es/check1.svg" alt="" class="card__check">
+                                    <p class="card__link card__bullettext">Точные остатки и корректная себестоимость</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <footer>
+        <div class="footer-text">
+            <div class="str1">
+                <a href="" class="additional">Политика конфиденциальности</a>
+                <span>•</span>
+                <a href="" class="additional">Дополнительная информация</a>
+            </div>
+            <div class="str1">2026</div>
+        </div>
+    </footer>
+</body>
+
+</html>
